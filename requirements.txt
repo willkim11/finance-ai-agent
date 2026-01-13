@@ -1,0 +1,10 @@
+langchain
+langgraph
+langchain-openai
+langchain-community
+langchain-google-genai
+yfinance
+tavily-python
+streamlit
+python-dotenv
+google-generativeai
